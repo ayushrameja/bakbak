@@ -1,19 +1,6 @@
 allowBuilds:
   electron-winstaller: false
   esbuild: true
-minimumReleaseAgeExclude:
-  - brace-expansion@1.1.19 || 1.1.20 || 1.1.21 || 2.1.5 || 2.1.6 || 2.1.7 || 5.0.8 || 5.0.9 || 5.0.10 || 5.0.11 || 5.0.12
-  - browserslist@4.28.7
-  - '@xmldom/xmldom@0.8.14 || 0.8.15'
-  - fast-uri@3.1.6 || 3.1.7 || 3.1.8 || 3.1.9
-  - baseline-browser-mapping@2.11.0
-  - js-yaml@4.3.2
-  - undici@6.28.1 || 6.29.1
-  - minimatch@11.0.1 || 11.0.8
-  - cross-spawn@7.1.0 || 7.1.1
-  - tar@7.5.24 || 8.0.0 || 8.0.2
-  - glob@14.0.6
-  - semver@5.7.3 || 6.3.2 || 7.8.6
 overrides:
   '@xmldom/xmldom@>=0.7.0 <=0.8.13': ^0.8.14
   '@xmldom/xmldom@>=0.7.0 <=0.8.14': ^0.8.15
